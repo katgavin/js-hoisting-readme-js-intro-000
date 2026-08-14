@@ -1,0 +1,43 @@
+/* Field Office design tokens
+ * Locked 2026-08-10. Palette version A.
+ * See docs/brand.md for context.
+ */
+
+:root {
+  /* ===== PALETTE ===== */
+  --fo-night-navy:      #0F1D2D; /* anchor */
+  --fo-field-green:     #3E5A3A; /* grounded field energy */
+  --fo-compass-orange:  #E26A2C; /* primary warm accent */
+  --fo-lantern-copper:  #9B4A0D; /* secondary warm accent */
+  --fo-parchment:       #F3E9D2; /* primary background */
+  --fo-dusk-taupe:      #8B7C66; /* secondary neutral */
+  --fo-ink-brown:       #2B1F17; /* text and hard dividers */
+  --fo-warm-brass:      #9A6F37; /* reserved for merch, not web */
+
+  /* ===== ROLES ===== */
+  --fo-color-bg:                var(--fo-parchment);
+  --fo-color-text:              var(--fo-ink-brown);
+  --fo-color-anchor:            var(--fo-night-navy);
+  --fo-color-accent-primary:    var(--fo-compass-orange);
+  --fo-color-accent-secondary:  var(--fo-lantern-copper);
+  --fo-color-grounded:          var(--fo-field-green);
+  --fo-color-secondary-neutral: var(--fo-dusk-taupe);
+
+  /* ===== TYPOGRAPHY =====
+   * Font license decision pending. See docs/open-items.md.
+   * Intended: Cranford Serif Bold (paid) + Source Sans 3 + FF Tisa Italic (paid).
+   * Placeholder while license open: Fraunces (hero only) + Newsreader (subheadings) + Source Sans 3 (body).
+   * Do not blanket-substitute Fraunces everywhere; keep hierarchy differentiation.
+   */
+  --fo-font-hero-display: 'Fraunces', 'Cranford Serif', Georgia, serif;
+  --fo-font-heading:      'Newsreader', 'Cranford Serif', Georgia, serif;
+  --fo-font-body:         'Source Sans 3', system-ui, -apple-system, sans-serif;
+  --fo-font-italic-accent:'Newsreader', 'FF Tisa', Georgia, serif;
+
+  /* ===== SPACING ===== */
+  --fo-space-xs: 0.5rem;
+  --fo-space-sm: 1rem;
+  --fo-space-md: 2rem;
+  --fo-space-lg: 4rem;
+  --fo-space-xl: 6rem;
+}
